@@ -1,0 +1,62 @@
+# ============================================================
+# wx_claw .gitignore
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# --- 虚拟环境 ---
+.venv/
+venv/
+ENV/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- 日志 ---
+log/
+
+# --- 运行时生成 ---
+*.log
+*.pid
+
+# --- 依赖锁文件（可选：如需锁定依赖则取消注释） ---
+# uv.lock
+
+# --- 第三方库（用户需自行克隆，见部署文档） ---
+pywechat/
+
+# --- 规划文档（内部设计文档，不随项目发布） ---
+doc/architecture_summary_and_coding_guide.md
+doc/entity_model_and_storage_design.md
+doc/wechat_bot_framework_design.md
+doc/session_management_design.md
+doc/openclaw_wechat_channel_proposal.md
+doc/virtual_desktop_isolation.md
+doc/research_report.md
+doc/wechat_versions.md
+doc/original_research/
+doc/pywechat_setup_guide.md
+
+# --- channel 插件（后期独立开发） ---
+channel/
+
+# --- 系统文件 ---
+Thumbs.db
+.DS_Store
+
+# --- 测试覆盖率 ---
+htmlcov/
+.coverage
+.pytest_cache/

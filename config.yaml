@@ -1,0 +1,31 @@
+# wx_claw 运行配置
+# 所有字段均有默认值，只需覆盖需要修改的项
+
+server:
+  host: "127.0.0.1"
+  port: 18790
+
+mongo:
+  uri: "mongodb://localhost:27017"
+  db_name: "wx_claw"
+
+poller:
+  interval: 0.5
+  mode: "light"       # light | deep
+
+sender:
+  send_delay: 0.3     # 消息发送间隔（秒），不低于 0.2
+  batch_size: 5
+
+log:
+  dir: "log"
+  debug: false
+  retention_days: 30
+
+wechat:
+  process_name: "WeChat.exe"
+  virtual_desktop: false   # 暂时关闭：与高频轮询冲突，后续优化
+
+openclaw:
+  enabled: false
+  ws_url: null         # OpenClaw WebSocket 地址，启用时填写
